@@ -32,18 +32,16 @@ Stop reading generic tech news. Subscribe to the feeds that Silicon Valley engin
 
 ### 🥇 AlphaSignal
 - **What it is:** The most technical AI newsletter in the world. It is literally curated by an AI that scans arXiv and GitHub to find the most impactful papers and repositories.
-- **Why you need it:** If a new architecture drops, AlphaSignal will tell you before anyone else.
 - **Link:** [alphasignal.ai](https://alphasignal.ai/)
 
-### 🥈 TLDR AI & TLDR Web Dev
-- **What it is:** Daily, bite-sized updates separated by category.
-- **Why you need it:** It filters out the fluff and gives you a 5-minute summary of the entire industry every morning.
-- **Link:** [tldr.tech](https://tldr.tech/)
+### 🥈 SemiAnalysis (The Economics of Compute)
+- **What it is:** The absolute authority on AI Hardware and GPU Economics (by Dylan Patel).
+- **Why you need it:** Software is bottlenecked by hardware. If you don't understand TSMC yields, Nvidia H100 networking clusters, and GPU constraints, you don't understand the AI industry.
+- **Link:** [semianalysis.com](https://www.semianalysis.com/)
 
-### 🥉 Ahead of AI (by Sebastian Raschka)
-- **What it is:** A deeply technical Substack focused on Machine Learning and LLM training from scratch.
-- **Why you need it:** Sebastian breaks down complex fine-tuning methods (LoRA, QLoRA) into digestible Python code.
-- **Link:** [magazine.sebastianraschka.com](https://magazine.sebastianraschka.com/)
+### 🥉 TLDR AI & TLDR Web Dev
+- **What it is:** Daily, bite-sized updates separated by category.
+- **Link:** [tldr.tech](https://tldr.tech/)
 
 ---
 
@@ -58,23 +56,36 @@ If you want to be a top 1% Engineer, you don't wait for tools to be released; yo
 ### The Benchmarks that Actually Matter
 - **LMSYS Chatbot Arena:** Stop reading generic benchmark tables provided by corporations. LMSYS uses a blind, crowdsourced **Elo Rating system** (like Chess) to rank models based on actual human preference. If a model is truly good, it shows up here. [chat.lmsys.org](https://chat.lmsys.org/)
 
-### The Researchers to Follow
-- **AK (@_akhaliq on X/Twitter):** The single most important account to follow in AI. He posts the absolute best papers, demos, and weights within minutes of them going live.
-
 ---
 
-## 💻 3. The Hacker's Radar (Code & Security)
+## 💻 3. The Hacker's Radar (Code & Architecture)
+
+### Lilian Weng's Blog (Lil'Log)
+- **The Value:** Lilian Weng is the Head of Safety Systems at OpenAI. Her blog posts on "LLM Powered Autonomous Agents" and "Prompt Engineering" are considered the gold standard in the industry.
+- **Link:** [lilianweng.github.io](https://lilianweng.github.io/)
 
 ### Simon Willison's Weblog
 - **The Value:** Simon is the co-creator of Django and the absolute authority on **AI Security and Prompt Injection**. If you want to understand how to hack an LLM or defend against it, his blog is mandatory reading.
 - **Link:** [simonwillison.net](https://simonwillison.net/)
 
-### GitHub Trending
-- **The Strategy:** Filter GitHub trending repositories by `Python`, `Rust`, or `C++`. Watch repositories from organizations like `ggerganov` (creator of `llama.cpp`) to see how models are being quantized to run on MacBooks.
+### Eugene Yan
+- **The Value:** Brilliant insights on building LLM products in production, vector databases, and MLOps evaluation from an Applied Scientist at Amazon.
+- **Link:** [eugeneyan.com](https://eugeneyan.com/)
 
 ---
 
-## 🎙️ 4. The Audio/Visual Masters (Podcasts & YouTube)
+## 💀 4. The Dark Arts: AI Alignment & Safety
+
+To understand the true risks of Artificial General Intelligence (AGI), you must leave mainstream philosophy behind and read the raw mathematics and theory.
+
+### LessWrong & The AI Alignment Forum
+- **What it is:** A community blog focused on human rationality and the existential risk of AGI.
+- **Why you need it:** This is where Eliezer Yudkowsky and top researchers debate the "Alignment Problem" (how to prevent a superintelligence from destroying humanity). It is mathematically dense, philosophically terrifying, and absolutely essential.
+- **Link:** [lesswrong.com](https://www.lesswrong.com/) | [alignmentforum.org](https://www.alignmentforum.org/)
+
+---
+
+## 🎙️ 5. The Audio/Visual Masters (Podcasts & YouTube)
 
 Do not waste time on "Tech Influencers" making reaction videos. Listen to the people actually writing the code.
 
@@ -91,13 +102,12 @@ Do not waste time on "Tech Influencers" making reaction videos. Listen to the pe
 
 ---
 
-## 🚇 5. The Underground (Communities & Forums)
+## 🚇 6. The Underground (Communities & Forums)
 
 To find out what's really happening, you have to go to the trenches.
 
 - 👾 **`r/LocalLLaMA` (Reddit):** The absolute epicenter of the Open-Source AI movement. If you want to know how to run a 70B model on your gaming PC, or how to bypass censorship on local weights, this is where you go.
-- 👾 **LangChain & LlamaIndex Discords:** The best places to see what breaks in production. When developers try to build RAG (Retrieval-Augmented Generation) and fail, they post their errors here. Learning from their errors is invaluable.
-- 👾 **EleutherAI Discord:** A decentralized collective of researchers where actual open-source science happens in the chat rooms.
+- 👾 **LangChain & LlamaIndex Discords:** The best places to see what breaks in production. When developers try to build RAG systems and fail, they post their errors here. Learning from their errors is invaluable.
 - 👾 **Y Combinator Hacker News:** The front page of Silicon Valley. Brutal, unforgiving, but technically pristine discussions. [news.ycombinator.com](https://news.ycombinator.com/)
 
 ---
